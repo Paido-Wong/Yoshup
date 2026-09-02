@@ -1,0 +1,53 @@
+# Unity-generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Unity cache and generated files
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# IDE settings
+/.vs/
+/.vscode/
+/.idea/
+*.unityproj
+*.sln.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+/ignore.conf
+
+# Crash reports and packaged builds
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+
+# Addressables generated data
+/ServerData/
+/Assets/AddressableAssetsData/*/*.bin*
